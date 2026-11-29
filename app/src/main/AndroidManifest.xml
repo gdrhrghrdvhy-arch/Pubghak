@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.tiffany.loader">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
@@ -8,7 +7,6 @@
 
     <application
         android:allowBackup="false"
-        android:extractNativeLibs="true"
         android:label="Tiffany Loader"
         android:theme="@android:style/Theme.Material.NoActionBar">
 
@@ -21,10 +19,5 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
-
-        <!-- заглушки под процессы виртуалки (10 слотов) -->
-        <activity android:name=".stub.StubActivity$P0" android:process=":p0"/>
-        <activity android:name=".stub.StubActivity$P1" android:process=":p1"/>
-        <activity android:name=".stub.StubActivity$P2" android:process=":p2"/>
     </application>
 </manifest>
