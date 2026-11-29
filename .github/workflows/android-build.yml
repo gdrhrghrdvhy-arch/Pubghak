@@ -26,11 +26,6 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Install NDK
-        run: |
-          echo "y" | sdkmanager --install "ndk;25.1.8937393"
-          echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/25.1.8937393" >> $GITHUB_ENV
-
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon --stacktrace
 
