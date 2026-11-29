@@ -1,0 +1,2 @@
+git clone --depth 1 https://github.com/jmpews/Dobby.git /tmp/dobby
+# нужна сборка libdobby.so под arm64 — проще взять готовые префабы из релизов
