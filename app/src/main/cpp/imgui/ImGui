@@ -1,0 +1,3 @@
+git clone --depth 1 https://github.com/ocornut/imgui.git /tmp/imgui
+cp -r /tmp/imgui/*.cpp /tmp/imgui/*.h app/src/main/cpp/imgui/
+cp -r /tmp/imgui/backends/imgui_impl_opengl3* app/src/main/cpp/imgui/backends/
